@@ -1,0 +1,16 @@
+name: local_stt
+description: A tiny local Android-only STT plugin for this project (embedded)
+version: 0.0.1
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.local_stt
+        pluginClass: LocalSttPlugin
